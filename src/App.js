@@ -1,24 +1,22 @@
 import logo from './logo.svg';
-import './App.css';
-
+import Navbar from './Compnent/Navbar';
+import { Routes, Route } from 'react-router-dom';
+import Home from './Compnent/Home';
+import Aboutme from './Compnent/Aboutme';
+import Offer from './Compnent/Offer';
+import Contact from './Compnent/Contact';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+ 
+   <>
+   <Navbar/>
+   <Routes>
+    <Route path='/Home' element={<Home/>}/>
+    <Route path='/Aboutme' element={<Aboutme/>}/>
+    <Route path='/Offer' element={<Offer/>}/>
+    <Route path='/Contact' element={<Contact/>}/>
+   </Routes>
+   </>
   );
 }
 
